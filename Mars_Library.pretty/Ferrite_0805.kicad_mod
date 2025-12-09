@@ -1,0 +1,227 @@
+(footprint "Ferrite_0805"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Ferrite Bead SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), Alternate KiCAD Library")
+	(tags "ferrite bead 0805")
+	(property "Reference" "REF**"
+		(at 0 -1.016 0)
+		(layer "F.SilkS")
+		(uuid "cecae367-9b03-43c3-8feb-81cf811ef4df")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(property "Value" "Ferrite_0805"
+		(at 0 1.55 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d960a7e-4049-466d-8104-4b2138275686")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3914ece6-e312-4644-a3fb-2aa888c20aed")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e9f8efe-dc66-40b1-926b-800cb4b666c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.635 -0.5588)
+		(end 0.635 -0.5588)
+		(stroke
+			(width 0.03)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ce4924a3-0ace-4a13-bd51-bd2090d4c465")
+	)
+	(fp_line
+		(start -0.635 0.5588)
+		(end 0.635 0.5588)
+		(stroke
+			(width 0.03)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f802c9f2-ae06-4d1d-8aa6-3489d4f45b45")
+	)
+	(fp_line
+		(start -0.381 0)
+		(end 0.381 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1b1bc5aa-5b1a-4c27-b9d9-010feb8d39a9")
+	)
+	(fp_poly
+		(pts
+			(xy -0.254 0.254) (xy 0.254 0.254) (xy 0.254 0.381) (xy -0.254 0.381)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "bd339aa0-e2f3-4c6b-b0c4-f647cfa29750")
+	)
+	(fp_poly
+		(pts
+			(xy 0.254 -0.254) (xy -0.254 -0.254) (xy -0.254 -0.381) (xy 0.254 -0.381)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "0039325e-2dc2-45eb-b96a-8fdf338b5aef")
+	)
+	(fp_line
+		(start -1.8415 -0.9525)
+		(end 1.8415 -0.9525)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c5dd798f-b462-4922-892e-fbe906b1a1c8")
+	)
+	(fp_line
+		(start -1.8415 0.9525)
+		(end -1.8415 -0.9525)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8cd6bcb5-bcd2-4870-add5-e5f0e49844e0")
+	)
+	(fp_line
+		(start 1.8415 -0.9525)
+		(end 1.8415 0.9525)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "da6d74dd-d6ca-48ba-a7e7-80b557c2f8ca")
+	)
+	(fp_line
+		(start 1.8415 0.9525)
+		(end -1.8415 0.9525)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9b29fc1e-7011-4e32-aee4-f08773d5fc34")
+	)
+	(fp_line
+		(start -1 -0.45)
+		(end 1 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6faa3864-29ad-4023-aac2-f80a5a996b8c")
+	)
+	(fp_line
+		(start -1 0.45)
+		(end -1 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ebc7807-95c8-47df-8b0b-b51bf305974f")
+	)
+	(fp_line
+		(start 1 -0.45)
+		(end 1 0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4b9e4355-4c3b-4728-aca7-b445c3dbb5c3")
+	)
+	(fp_line
+		(start 1 0.45)
+		(end -1 0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8940a738-5e53-412e-9737-b902ace76013")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "259fd733-522c-4f43-a0d2-d5957cfe2946")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.0625 0)
+		(size 0.875 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "d0207f4a-917b-4dca-8151-c32d03e5eeae")
+	)
+	(pad "2" smd roundrect
+		(at 1.0625 0)
+		(size 0.875 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "be7874a9-b09f-4cd8-ab8c-eeba200c2947")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

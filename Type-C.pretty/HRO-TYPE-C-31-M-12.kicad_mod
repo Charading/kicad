@@ -1,0 +1,223 @@
+(footprint "HRO-TYPE-C-31-M-12"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -9.25 0)
+		(layer "F.SilkS")
+		(uuid "267f3a85-dad9-41a8-9d93-868bd6d5d4e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "HRO-TYPE-C-31-M-12"
+		(at 0 1.15 0)
+		(layer "Dwgs.User")
+		(uuid "5ba344a5-8ca8-4712-9a37-788f75093374")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "03a2ff03-cca0-4f98-8ada-2ae82da5050f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c48cfe2c-07f2-446d-b543-b33dbfa9f9b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4.47 -7.3)
+		(end 4.47 -7.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "4f5bdade-e99f-4cb5-86a8-c1a93c54971b")
+	)
+	(fp_line
+		(start -4.47 0)
+		(end -4.47 -7.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "60a11d0b-249b-469e-8a3e-8b53fe44d4ea")
+	)
+	(fp_line
+		(start -4.47 0)
+		(end 4.47 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "ecdb921f-5c8c-4449-8075-6c9be5e544af")
+	)
+	(fp_line
+		(start 4.47 0)
+		(end 4.47 -7.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "fb37640b-29e9-40dd-8c96-9480d1cdf408")
+	)
+	(pad "" np_thru_hole circle
+		(at -2.89 -6.25)
+		(size 0.65 0.65)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a81bd9dd-cab9-4497-a3d0-696e172899d7")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.89 -6.25)
+		(size 0.65 0.65)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0b074f61-7d64-4ca3-b35f-c8cfe1428dac")
+	)
+	(pad "1" smd rect
+		(at -3.225 -7.695)
+		(size 0.6 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "49f06af3-fe7e-4858-918a-5d1e5ec4a2b5")
+	)
+	(pad "2" smd rect
+		(at -2.45 -7.695)
+		(size 0.6 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "68e370a1-d466-4acb-82b3-3cf2255152e8")
+	)
+	(pad "3" smd rect
+		(at -1.75 -7.695)
+		(size 0.3 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "492d85bc-d252-45ac-bc44-50df71392c89")
+	)
+	(pad "4" smd rect
+		(at -1.25 -7.695)
+		(size 0.3 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "29578ad7-c576-4ccc-aae5-49654d31b64f")
+	)
+	(pad "5" smd rect
+		(at -0.75 -7.695)
+		(size 0.3 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "315d2d79-8244-4183-8ab4-e2e231bd4d6e")
+	)
+	(pad "6" smd rect
+		(at -0.25 -7.695)
+		(size 0.3 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b167113-0906-4a1c-943c-7ce9128c9152")
+	)
+	(pad "7" smd rect
+		(at 0.25 -7.695)
+		(size 0.3 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4d33d120-1c91-45c0-bc60-16a52c2993c2")
+	)
+	(pad "8" smd rect
+		(at 0.75 -7.695)
+		(size 0.3 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "226a8aa4-ca3e-4d18-a5da-20939cb2be7f")
+	)
+	(pad "9" smd rect
+		(at 1.25 -7.695)
+		(size 0.3 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7d291dc0-769b-4cc7-befd-26b7c1aecef5")
+	)
+	(pad "10" smd rect
+		(at 1.75 -7.695)
+		(size 0.3 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b4985466-3074-4db6-87e7-caa8c3832f66")
+	)
+	(pad "11" smd rect
+		(at 2.45 -7.695)
+		(size 0.6 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2c687616-b32e-45e6-b38e-0ace98dc3b5c")
+	)
+	(pad "12" smd rect
+		(at 3.225 -7.695)
+		(size 0.6 1.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ebb92be7-396f-488d-ae53-45f4aa9984b6")
+	)
+	(pad "13" thru_hole oval
+		(at -4.32 -6.78)
+		(size 1 2.1)
+		(drill oval 0.6 1.7)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "82884e89-2538-4e78-8604-3e52c192f1cc")
+	)
+	(pad "13" thru_hole oval
+		(at -4.32 -2.6)
+		(size 1 1.6)
+		(drill oval 0.6 1.2)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "f3b54f26-49bb-4019-b145-ee0cf3270dc4")
+	)
+	(pad "13" thru_hole oval
+		(at 4.32 -6.78)
+		(size 1 2.1)
+		(drill oval 0.6 1.7)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "5f516717-a2b8-4c21-8dd6-89d2debd7417")
+	)
+	(pad "13" thru_hole oval
+		(at 4.32 -2.6)
+		(size 1 1.6)
+		(drill oval 0.6 1.2)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "b37a8bb2-ee46-478b-9d68-fc0a0671959a")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_FOOTPRINTS}/Type-C.pretty/HRO  TYPE-C-31-M-12.step"
+		(offset
+			(xyz -4.46 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

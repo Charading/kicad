@@ -1,0 +1,299 @@
+(footprint "RotaryEncoder_MX_EC11_CircularMountingHoles"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Alps rotary encoder, EC11E... without switch (pins are dummy), vertical shaft, mounting holes with circular drills, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E15204A3.html")
+	(tags "rotary encoder")
+	(property "Reference" "REF**"
+		(at 0 -4.572 0)
+		(layer "F.SilkS")
+		(uuid "46471879-cf2d-4c6e-97ef-df315d31cbe0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RotaryEncoder_EC11_Vertical_CircleHoles"
+		(at 0.254 8.89 0)
+		(layer "F.Fab")
+		(uuid "c24306ce-3db0-4440-af1e-ee132e1e5519")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "743c016d-b629-4a56-a002-1cec4395c072")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "57ae5a49-134f-4ab9-97cd-178e587bf605")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 0 -0.5)
+		(end 0 0.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c92e9152-c241-4548-89be-cc40f13e2dda")
+	)
+	(fp_line
+		(start 0.5 0)
+		(end -0.5 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c87cc15f-2297-42f4-8c3b-aedd2b706466")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6d1e5e52-93bc-478f-960a-72169cb87ce0")
+	)
+	(fp_rect
+		(start -9.525 -9.525)
+		(end 9.525 9.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "981deec0-e88e-4d60-86d2-d464958d2ae4")
+	)
+	(fp_line
+		(start -7.45 8)
+		(end -7.45 -8.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "397e38de-327b-4934-a472-2e975be6097f")
+	)
+	(fp_line
+		(start -7.45 8)
+		(end 7.45 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e31ff6c6-ab53-428e-9797-7fb2cc130e10")
+	)
+	(fp_line
+		(start 7.45 -8.75)
+		(end -7.45 -8.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "10f1f46c-90f3-4d46-86d6-4261096238f1")
+	)
+	(fp_line
+		(start 7.45 -8.75)
+		(end 7.45 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d44def74-5079-4e61-8da7-0e16875fab71")
+	)
+	(fp_line
+		(start -5.8 -6)
+		(end 4.7 -6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6908dc9e-869e-4e7b-bcd8-4e3c08f46414")
+	)
+	(fp_line
+		(start -5.8 6)
+		(end -5.8 -6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fdc0b485-c172-420d-9ad7-8091d602639d")
+	)
+	(fp_line
+		(start 0 -3)
+		(end 0 3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "41b37823-df45-4e6d-8d8f-2aa27d3adb31")
+	)
+	(fp_line
+		(start 3 0)
+		(end -3 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "694480ab-53cb-4574-8985-4fb550292880")
+	)
+	(fp_line
+		(start 4.7 -6)
+		(end 5.8 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f221aeda-5eb1-4712-83bb-b31ecd8b175d")
+	)
+	(fp_line
+		(start 5.8 -5)
+		(end 5.8 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4b92a9a9-6c6c-40a6-aa36-fe2ffb3a0d85")
+	)
+	(fp_line
+		(start 5.8 6)
+		(end -5.8 6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b366fd52-1102-4861-b916-fbe5d2ff3994")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7745f144-0918-4181-a2e7-968a742aadbb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 4.572 0)
+		(layer "F.Fab")
+		(uuid "4d224bee-1361-418d-a24b-8a67af48e83f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "A" thru_hole circle
+		(at 2.5 -7.5 270)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5c1acccb-7435-4bca-97a8-454d51cd2393")
+	)
+	(pad "B" thru_hole circle
+		(at -2.5 -7.5 270)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a55b86f4-23dc-4f6b-afe9-8b4fb7043e90")
+	)
+	(pad "C" thru_hole circle
+		(at 0 -7.5 270)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c9530e07-f609-4191-8a3c-9b96b5921f34")
+	)
+	(pad "MP" thru_hole circle
+		(at -5.6 0 270)
+		(size 3.2 3.2)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "23217c68-b775-4c39-9802-8a6524d730f7")
+	)
+	(pad "MP" thru_hole circle
+		(at 5.6 0 270)
+		(size 3.2 3.2)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "02b91122-7dc2-47cb-813c-9bf3046c509a")
+	)
+	(pad "S1" thru_hole circle
+		(at -2.5 7 270)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ad9485a7-23d1-4f76-91ee-42fcbad2a8d4")
+	)
+	(pad "S2" thru_hole circle
+		(at 2.5 7 270)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a97bf9ed-ca5f-4863-94e2-965ba1635a43")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Rotary_Encoder.3dshapes/RotaryEncoder_Alps_EC11E_Vertical_H20mm_CircularMountingHoles.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,252 @@
+(footprint "PogoPin_01x04_P2.54mm_Male"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
+	(tags "Through hole pin header THT 1x04 2.54mm single row")
+	(property "Reference" "REF**"
+		(at 0 -6.35 0)
+		(layer "F.SilkS")
+		(uuid "25322962-ab01-4a61-a4ca-f62661588a19")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PogoPin_01x04_P2.54mm_Male"
+		(at 0 14.224 0)
+		(layer "F.Fab")
+		(uuid "48963355-66d3-444a-9272-7fa4da918475")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a668a17-da29-466a-b6dd-25bcbaadf62e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32613cce-dbf7-42ef-844c-3d5d3ff33f13")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.286 -5.461)
+		(end -2.286 12.827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f94494a8-b8cd-49f4-9e4a-cd4646a962af")
+	)
+	(fp_line
+		(start -2.286 -5.461)
+		(end 2.286 -5.461)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c33bf67-a006-4009-830c-552350378cb6")
+	)
+	(fp_line
+		(start -2.286 12.827)
+		(end 2.286 12.827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83fcfb1b-a5ec-4cca-8c7c-1b877f22f149")
+	)
+	(fp_line
+		(start 2.286 -5.461)
+		(end 2.286 12.827)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f12a4385-177a-4ba2-85e9-9532880e6d2c")
+	)
+	(fp_line
+		(start -2.54 -5.715)
+		(end -2.54 13.081)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6616dcf1-0617-4711-8e23-87767cb27a5e")
+	)
+	(fp_line
+		(start -2.54 13.081)
+		(end 2.54 13.081)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "66074dcc-8fe4-474b-82a2-6fbe99f18b62")
+	)
+	(fp_line
+		(start 2.54 -5.715)
+		(end -2.54 -5.715)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b36db9e3-ee63-4607-8c56-e2ebbf9a0e89")
+	)
+	(fp_line
+		(start 2.54 13.081)
+		(end 2.54 -5.715)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "55baca65-df24-450a-9e94-5c4621d0cb52")
+	)
+	(fp_line
+		(start -2.159 -5.334)
+		(end 2.159 -5.334)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f1d76bd-dc6b-4fef-a594-2046909bef8e")
+	)
+	(fp_line
+		(start -2.159 12.7)
+		(end -2.159 -5.334)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc2c4dbb-8568-43d6-8597-515e6264afe0")
+	)
+	(fp_line
+		(start 2.159 -5.334)
+		(end 2.159 12.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "175d2257-cca9-4e12-9819-dcefffc865c9")
+	)
+	(fp_line
+		(start 2.159 12.7)
+		(end -2.159 12.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f4b5bdbf-afad-4526-bca2-3b826dc2f60c")
+	)
+	(fp_circle
+		(center 0 -2.54)
+		(end 1.27 -2.54)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3889f5f9-bdf5-4c0f-a1b3-8bdbb0b0c8d4")
+	)
+	(fp_circle
+		(center 0 10.16)
+		(end 1.27 10.16)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7a043b4a-c71f-4e72-94c2-d724f3f5371a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3.81 90)
+		(layer "F.Fab")
+		(uuid "bb732386-521c-4d3f-9a02-ec262bf7e0a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "59654e47-45b0-4352-b28b-058fef8d7010")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ca6e646f-f148-4ae5-ab14-5add9d8e24a4")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.08)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bf80720d-536e-4104-9405-b2fccb6dc2ec")
+	)
+	(pad "4" thru_hole circle
+		(at 0 7.62)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d8002b1c-2f60-4f6a-b828-29d66a934dea")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/kris-/OneDrive/Documents/KiCad/9.0/3dmodels/kicad-pogo-connector/connector-male-4p.step"
+		(offset
+			(xyz 2 -2.54 -3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -90)
+		)
+	)
+)
